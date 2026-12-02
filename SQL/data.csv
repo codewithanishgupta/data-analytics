@@ -1,0 +1,13 @@
+order_id,customer_name,city,product,category,quantity,price_per_unit,discount_percent,order_date,delivery_date,payment_mode,order_status,rating,seller_id
+13,Amarpali Duby,Bijar,Laptop,Electronics,3,88898,20,25-01-09,25-01-10,Credit Card,Delivered,5,997
+2,Neha Verma,Mumbai,Headphones,Electronics,2,2500,0,25-01-10,25-01-11,UPI,Cancelled,4,2
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
